@@ -9,7 +9,7 @@ const education = [
   {
     degree: "Master of Computer Applications (MCA)",
     institution: "SRM Institute of Research and Technology (Online)",
-    year: "2023 - 2025",
+    year: "2025 - 2027",
   },
   {
     degree: "Bachelor of Computer Applications (BCA)",
